@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727836082278",
+    "project_id": "scrubtalksbykabila",
+    "storage_bucket": "scrubtalksbykabila.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727836082278:android:646910b4c0a5097467ada7",
+        "android_client_info": {
+          "package_name": "com.example.kabilafmgs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbHIsDiag0fWcatO31R33EioGrvX7UUhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

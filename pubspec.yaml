@@ -1,0 +1,40 @@
+name: scrubtalks
+description: "ScrubTalks by KABILA — Unfiltered medical college reviews & ratings for MBBS, CRMI interns, and resident doctors across India."
+publish_to: 'none'
+version: 1.0.0+1
+
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+  firebase_auth: ^5.3.1
+
+  # Routing
+  go_router: ^14.3.0
+
+  # State management
+  provider: ^6.1.2
+
+  # UI / utils
+  google_fonts: ^6.2.1
+  url_launcher: ^6.3.1
+  intl: ^0.19.0
+  flutter_svg: ^2.0.10+1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
